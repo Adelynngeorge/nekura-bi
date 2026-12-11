@@ -1,0 +1,57 @@
+
+# ignoring api keys and environment variables
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# ignoring python virtual environments
+.venv/
+.venv312/
+venv/
+env/
+
+# ignoring python cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# ignoring testing and coverage cache files
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
+
+# ignoring raw and processed datasets
+data/raw/
+data/processed/
+
+# ignoring local database files
+database/*.db
+database/*.db-journal
+database/*.db-wal
+database/*.db-shm
+database/*.sqlite
+database/*.sqlite3
+
+# ignoring generated business reports
+reports/*.xlsx
+reports/*.csv
+
+# ignoring temporary backup files
+*.bak
+*.tmp
+*.log
+
+# ignoring mac system files
+.DS_Store
+
+# ignoring local editor settings
+.vscode/
+.idea/
+
+# ignoring local ai agent configuration
+.agents/
+
