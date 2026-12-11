@@ -293,7 +293,7 @@ with dashboard_tab:
             color_discrete_sequence=[
                 CHART_COLORS[0]
             ],
-            template="business_intelligence"
+            template="nekura_bi"
         )
 
         fig.update_traces(
@@ -353,7 +353,7 @@ with dashboard_tab:
                 "price_usd": "Revenue (USD)",
                 "product_category_name_english": "Category"
             },
-            template="business_intelligence"
+            template="nekura_bi"
         )
 
         fig.update_traces(
@@ -406,7 +406,7 @@ with dashboard_tab:
                 "customer_state": "State",
                 "price_usd": "Revenue (USD)"
             },
-            template="business_intelligence"
+            template="nekura_bi"
         )
 
         fig.update_traces(
